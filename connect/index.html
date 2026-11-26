@@ -4,21 +4,25 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Ulrike Tooke · NorthTree Financial</title>
-  <meta name="description" content="Ulrike Tooke, Financial Broker at NorthTree Financial. Call, email, book a meeting, or save my contact details." />
+  <meta name="description" content="Ulrike Tooke, Independent Financial Broker at NorthTree Financial. Call, email, book a meeting, or save my contact details." />
   <meta property="og:title" content="Ulrike Tooke · NorthTree Financial" />
-  <meta property="og:description" content="Financial Broker — Orienting Wealth. Deepening Roots." />
+  <meta property="og:description" content="Independent Financial Broker — Orienting Wealth. Deepening Roots." />
   <meta property="og:type" content="profile" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..600&family=Montserrat:wght@400;500;600&family=Cormorant+Garamond:ital@1&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #1f281a;
-      --panel: #2f3d2b;
-      --panel-2: #273320;
-      --fg: #f1e9d9;
-      --muted: #b7b4a0;
-      --accent: #b99750;
-      --accent-soft: #ccab6a;
-      --accent-ink: #26301d;
-      --border: rgba(241, 233, 217, 0.13);
+      --bg: #1a2a23;
+      --panel: #243c34;
+      --panel-2: #20342d;
+      --fg: #f7f6f4;
+      --muted: #b7c4b0;
+      --accent: #b35c32;
+      --accent-soft: #c76b40;
+      --accent-ink: #f7f6f4;
+      --gold: #d8a545;
+      --border: rgba(247, 246, 244, 0.14);
     }
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
     html, body { margin: 0; }
@@ -28,8 +32,8 @@
       align-items: center;
       justify-content: center;
       padding: 28px 18px calc(28px + env(safe-area-inset-bottom));
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: radial-gradient(1100px 560px at 50% -12%, #3a4a33 0%, var(--bg) 60%);
+      font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: radial-gradient(1100px 560px at 50% -12%, #2f4a3d 0%, var(--bg) 60%);
       color: var(--fg);
       -webkit-font-smoothing: antialiased;
     }
@@ -51,30 +55,32 @@
       object-position: 50% 22%;
       margin: 0 auto 18px;
       display: block;
-      border: 3px solid rgba(185, 151, 80, 0.65);
+      border: 3px solid var(--accent);
       box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
     }
     h1 {
-      font-size: 1.6rem;
-      font-weight: 650;
-      margin: 0 0 4px;
-      letter-spacing: -0.01em;
+      font-family: 'Fraunces', Georgia, 'Times New Roman', serif;
+      font-size: 2rem;
+      font-weight: 600;
+      line-height: 1.1;
+      margin: 0 0 6px;
     }
     .title {
-      color: var(--accent);
-      font-size: 0.82rem;
+      color: var(--gold);
+      font-size: 0.78rem;
       font-weight: 600;
-      letter-spacing: 0.14em;
+      letter-spacing: 0.15em;
       text-transform: uppercase;
-      line-height: 1.7;
+      line-height: 1.75;
       margin: 0 0 12px;
     }
     .company { font-size: 1rem; font-weight: 600; margin: 0; }
     .tagline {
-      color: var(--muted);
-      font-size: 0.9rem;
+      font-family: 'Cormorant Garamond', Georgia, serif;
       font-style: italic;
-      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 1.18rem;
+      margin: 5px 0 0;
     }
     .divider {
       height: 1px;
@@ -90,17 +96,18 @@
       width: 100%;
       padding: 14px 16px;
       border-radius: 13px;
-      font-size: 1rem;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.98rem;
       font-weight: 600;
       text-decoration: none;
       border: 1px solid var(--border);
-      background: rgba(241, 233, 217, 0.05);
+      background: rgba(247, 246, 244, 0.05);
       color: var(--fg);
       transition: transform 0.08s ease, background 0.15s ease, border-color 0.15s ease;
     }
-    .btn:hover { background: rgba(241, 233, 217, 0.1); border-color: rgba(241, 233, 217, 0.22); }
+    .btn:hover { background: rgba(247, 246, 244, 0.1); border-color: rgba(247, 246, 244, 0.24); }
     .btn:active { transform: scale(0.985); }
-    .btn .ico { flex: 0 0 22px; width: 22px; height: 22px; color: var(--accent); }
+    .btn .ico { flex: 0 0 22px; width: 22px; height: 22px; color: var(--gold); }
     .btn .ico svg { width: 100%; height: 100%; display: block; }
     .btn .label { text-align: left; }
     .btn.primary {
@@ -113,8 +120,9 @@
     .footer {
       margin-top: 22px;
       color: var(--muted);
-      font-size: 0.72rem;
-      letter-spacing: 0.08em;
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
       text-transform: uppercase;
     }
   </style>
